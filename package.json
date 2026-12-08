@@ -5,7 +5,7 @@
   "main": "dist/framework/server.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/framework/server.js",
+    "start": "tsx src/framework/server.ts",
     "dev": "tsx watch src/framework/server.ts"
   },
   "keywords": [],
