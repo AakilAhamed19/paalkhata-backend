@@ -3,17 +3,30 @@
   "compilerOptions": {
     // File Layout
     "paths": {
-      "@/*": ["./*"],
-      "@adapter/*": ["./src/adapter/*"],
-      "@application/*": ["./src/application/*"],
-      "@config/*": ["./src/config/*"],
-      "@framework/*": ["./src/framework/*"],
-      "@infrastructure/*": ["./src/infrastructure/*"],
-      "@shared/*": ["./src/shared/*"]
+      "@/*": [
+        "./*"
+      ],
+      "@adapter/*": [
+        "./src/adapter/*"
+      ],
+      "@application/*": [
+        "./src/application/*"
+      ],
+      "@config/*": [
+        "./src/config/*"
+      ],
+      "@framework/*": [
+        "./src/framework/*"
+      ],
+      "@infrastructure/*": [
+        "./src/infrastructure/*"
+      ],
+      "@shared/*": [
+        "./src/shared/*"
+      ]
     },
-    // "rootDir": "./src",
-    // "outDir": "./dist",
-
+    "rootDir": "./src",
+    "outDir": "./dist",
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
     "module": "preserve",
@@ -24,16 +37,13 @@
     // "lib": ["esnext"],
     // "types": ["node"],
     // and npm install -D @types/node
-
     // Other Outputs
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
-
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
-
     // Style Options
     // "noImplicitReturns": true,
     // "noImplicitOverride": true,
@@ -41,10 +51,8 @@
     // "noUnusedParameters": true,
     // "noFallthroughCasesInSwitch": true,
     // "noPropertyAccessFromIndexSignature": true,
-
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-
     // Recommended Options
     "strict": true,
     "verbatimModuleSyntax": false,
