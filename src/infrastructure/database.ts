@@ -30,6 +30,11 @@ export const AppDataSource = new DataSource({
     ],
     synchronize: true,
     ssl: config.isProduction ? { rejectUnauthorized: false } : false,
+    extra: {
+        max: 10,
+        idleTimeoutMillis: 30000,
+        connectionTimeoutMillis: 10000,
+    },
 });
 
 export const initializeDataSource = async (): Promise<DataSource> => {
